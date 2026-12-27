@@ -123,7 +123,6 @@ blockquote p { font-family: var(--serif); font-size: 19px; line-height: 1.5; mar
   .interests, .cards { grid-template-columns: 1fr; }
   .timeline li { grid-template-columns: 1fr; gap: 2px; }
   .top nav a { margin-left: 14px; font-size: 14px; }
-  .top nav a:nth-child(3) { display: none; }
 }
 @media print { .top, .pn, .back { display: none; } }
 
@@ -145,3 +144,14 @@ html[lang="zh-Hans"] body { line-height: 1.8; }
 .project .side dd { margin: 2px 0 0; font-size: 15px; }
 .project .side .button { display: block; text-align: center; margin-top: 18px; font-size: 15px; }
 @media (max-width: 720px) { .project .body { grid-template-columns: 1fr; gap: 20px; } .project .side { position: static; } }
+
+/* brief restructure */
+.hero .sublead { color: var(--muted); margin: -6px 0 14px; }
+section h3 { margin-top: 28px; }
+#interests .muted { max-width: 760px; }
+@media (max-width: 720px) {
+  .top .wrap { flex-wrap: wrap; height: auto; padding-top: 10px; }
+  .top nav { width: 100%; display: flex; overflow-x: auto; white-space: nowrap; gap: 16px; padding: 4px 0 8px; scrollbar-width: none; }
+  .top nav::-webkit-scrollbar { display: none; }
+  .top nav a { margin-left: 0; flex: none; }
+}
